@@ -4,7 +4,7 @@
 
 Agregar datos simples
 
-[]
+[Mas detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Estrategias-de-pruebas)
 
 ## Supuestos
 
