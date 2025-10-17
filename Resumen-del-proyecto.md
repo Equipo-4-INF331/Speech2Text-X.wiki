@@ -1,5 +1,4 @@
-
-**Speech2Text X – Solución definitiva para transcripción de audios**
+# Speech2Text X – Solución definitiva para transcripción de audios
 
 El problema a resolver es que las soluciones actuales para transcribir audios tienen costos elevados o planes restrictivos, son plataformas cerradas, ofrecen tiempos de espera poco claros y dificultan la distribución del resultado. Además, carecen de funciones avanzadas como la diarización de hablantes y los resúmenes automáticos. Esto afecta a profesionales y estudiantes que pierden tiempo y dinero en procesos fragmentados.
 
