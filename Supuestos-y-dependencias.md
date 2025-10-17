@@ -6,6 +6,8 @@ Se hicieron las siguientes simplificaciones para cumplir con el MVP de la Entreg
 
 * **Roles y Autenticación:** Se trabaja con un **único rol de usuario**. La gestión avanzada de roles queda pendiente.
 * **Diseño Gráfico:** El foco es la funcionalidad CRUD. El **diseño visual es básico**.
+* **Grabacion de audios:** Actualmente solo se puede subir los audios, no grabarlos directamente en la aplicación
+* **Escucha de audios:** Actualmente no se puede escuchar los audios dispuestos en el sitio
 
 ---
 
