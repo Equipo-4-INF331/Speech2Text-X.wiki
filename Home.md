@@ -6,6 +6,9 @@ Bienvenido a la Wiki del proyecto **Speech2Text X**, un portal universal y colab
 ## 📝 Resumen del Proyecto
 
 Aquí encontrará los objetivos, la misión, la visión y los principios clave que guían el desarrollo de la aplicación.
+
+[Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Resumen-del-proyecto)](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Resumen-del-proyecto)
+
 [Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Resumen-del-proyecto)](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Resumen-del-proyecto)
 
 ***
