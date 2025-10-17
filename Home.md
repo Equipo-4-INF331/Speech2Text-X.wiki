@@ -7,9 +7,7 @@ Bienvenido a la Wiki del proyecto **Speech2Text X**, un portal universal y colab
 
 Aquí encontrará los objetivos, la misión, la visión y los principios clave que guían el desarrollo de la aplicación.
 
-[Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Resumen-del-proyecto)](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Resumen-del-proyecto)
-
-[Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Resumen-del-proyecto)](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Resumen-del-proyecto)
+[Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Resumen-del-proyecto)
 
 ***
 
@@ -17,7 +15,7 @@ Aquí encontrará los objetivos, la misión, la visión y los principios clave q
 
 Detalle de las actividades llevadas a cabo en esta etapa, destacando las funcionalidades CRUD (Crear, Leer, Actualizar, Eliminar) implementadas y los logros alcanzados en el Mínimo Producto Viable (MVP).
 
-[Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Descripci%C3%B3n-del-trabajo-realizado)](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Descripci%C3%B3n-del-trabajo-realizado)
+[Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Descripci%C3%B3n-del-trabajo-realizado)
 
 ***
 
@@ -25,7 +23,7 @@ Detalle de las actividades llevadas a cabo en esta etapa, destacando las funcion
 
 Listado del *stack* tecnológico (React, Node.js/Express) y las herramientas utilizadas, con una explicación de cómo contribuyen al proceso de pruebas automatizadas con **Jest**.
 
-[Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Tecnolog%C3%ADas-de-aplicaci%C3%B3n-y-su-relaci%C3%B3n-con-las-pruebas)](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Tecnolog%C3%ADas-de-aplicaci%C3%B3n-y-su-relaci%C3%B3n-con-las-pruebas)
+[Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Tecnolog%C3%ADas-de-aplicaci%C3%B3n-y-su-relaci%C3%B3n-con-las-pruebas)
 
 ***
 
@@ -33,7 +31,7 @@ Listado del *stack* tecnológico (React, Node.js/Express) y las herramientas uti
 
 Descripción de la metodología de pruebas adoptada, incluyendo los tipos de pruebas realizadas (Unitarias, Integración), las herramientas empleadas y la cobertura enfocada en las funcionalidades CRUD.
 
-[Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Estrategias-de-pruebas)](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Estrategias-de-pruebas)
+[Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Estrategias-de-pruebas)
 
 ***
 
@@ -41,4 +39,4 @@ Descripción de la metodología de pruebas adoptada, incluyendo los tipos de pru
 
 Listado de las **condiciones asumidas** para simplificar el MVP y la identificación de **factores externos** (dependencias de terceros, créditos en la nube, etc.) que influyen en el proyecto.
 
-[Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Supuestos-y-dependencias)](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Supuestos-y-dependencias)
+[Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Supuestos-y-dependencias)
