@@ -1,4 +1,4 @@
-# Descripción del Trabajo Realizado
+# Entrega 1
 
 La Entrega 1 de Speech2Text X se enfocó en la construcción de la base del ambiente CI/CD y en el desarrollo de un Mínimo Producto Viable (MVP) que implementa las funcionalidades CRUD sobre el elemento principal del sistema: la Transcripción/Audio.
 
