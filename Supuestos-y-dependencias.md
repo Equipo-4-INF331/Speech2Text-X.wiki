@@ -1,6 +1,6 @@
 # Entrega 1
 
-## Supuestos Asumidos (Internos) 📋
+## Supuestos Asumidos
 
 Se hicieron las siguientes simplificaciones para cumplir con el MVP de la Entrega 1:
 
@@ -9,7 +9,7 @@ Se hicieron las siguientes simplificaciones para cumplir con el MVP de la Entreg
 
 ---
 
-## Factores Externos (Dependencias) 🔗
+## Factores Externos (Dependencias)
 
 Estos elementos fuera del control directo del equipo pueden influir en el proyecto:
 
