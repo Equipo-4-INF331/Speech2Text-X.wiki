@@ -1,5 +1,3 @@
-Entendido. Para evitar problemas al copiar a la Wiki de GitHub (que a veces tiene inconvenientes con la estructura de tablas complejas o la sintaxis Markdown específica), presentaré la información de las funcionalidades implementadas en formato de lista y párrafos.
-
 # Descripción del Trabajo Realizado
 
 La Entrega 1 de Speech2Text X se enfocó en la construcción de la base del ambiente CI/CD y en el desarrollo de un Mínimo Producto Viable (MVP) que implementa las funcionalidades CRUD sobre el elemento principal del sistema: la Transcripción/Audio.
