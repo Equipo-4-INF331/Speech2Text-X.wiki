@@ -40,3 +40,7 @@ Descripción de la metodología de pruebas adoptada, incluyendo los tipos de pru
 Listado de las **condiciones asumidas** para simplificar el MVP y la identificación de **factores externos** (dependencias de terceros, créditos en la nube, etc.) que influyen en el proyecto.
 
 [Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Supuestos-y-dependencias)
+
+## Evidencia del trabajo realizado
+Evidencia del trabajo realizado por el equipo durante el desarollo y testing
+[Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Evidencia-del-Trabajo-Realizado)
