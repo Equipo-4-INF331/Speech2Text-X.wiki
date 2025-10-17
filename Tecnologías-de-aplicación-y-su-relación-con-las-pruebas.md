@@ -21,5 +21,3 @@ El aseguramiento de calidad se integra desde el inicio, con una herramienta cent
     * En **React**, Jest verifica que los componentes de la interfaz de usuario se rendericen y se comporten como se espera.
 * **React y Modularidad:** La naturaleza de componentes de React facilita la escritura de pruebas unitarias aisladas, asegurando que cada elemento (como la lista de audios o el botón de edición) funcione correctamente antes de ser integrado.
 * **GitHub para la Integración Continua:** Aunque el proceso completo de CI se verá en entregas futuras, la base en GitHub permite que las pruebas de Jest se integren automáticamente con la plataforma (usando herramientas como GitHub Actions), ejecutándose en cada cambio para garantizar que el código que se fusione mantenga la calidad requerida.
-
-En síntesis, la elección de Jest es crucial, ya que permite la cobertura de pruebas en las capas Frontend y Backend, validando el funcionamiento de todas las operaciones CRUD implementadas.
