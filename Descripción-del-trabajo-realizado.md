@@ -6,7 +6,7 @@ La Entrega 1 de Speech2Text X se enfocó en la construcción de la base del ambi
 
 1.  **Definición Metodológica:** Se estableció el problema Speech2Text X. Se definieron los roles del equipo, se creó el repositorio en GitHub y se adoptaron las metodologías GitFlow y Kanban (en JIRA), incluyendo la definición y estimación de Historias de Usuario para el MVP.
 2.  **Configuración de Herramientas:** Se configuró el ambiente de desarrollo base y las integraciones clave: GitHub, Slack y JIRA. Se seleccionó e implementó **Jest** como herramienta de *testing* automatizado.
-3.  **Configuración de Plataforma:** Se inicializó la plataforma en la nube [GCP / Azure / AWS] para alojar el ambiente base del proyecto.
+3.  **Configuración de Plataforma:** Se inicializó la plataforma en la nube [AWS] para alojar el ambiente base del proyecto.
 
 ## Logros y Funcionalidades Implementadas (MVP - CRUD)
 
