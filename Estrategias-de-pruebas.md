@@ -38,3 +38,23 @@ La cobertura se centró en asegurar que las siguientes funcionalidades esenciale
 * **Eliminación (D):** **Borrar audio/transcripción** (`SeleccionHistorial` y `deleteAudio`).
 
 Las pruebas también validan el manejo de las validaciones de *input* (ej. filtros de fecha) y los mensajes de error (*error handling*) en ambas capas.
+
+---
+
+## Cobertura de Pruebas
+
+El objetivo de la Entrega 1 era establecer una base de pruebas con alta cobertura en las funcionalidades CRUD del MVP. Se logró una cobertura promedio general del **85.98% en el *Frontend*** y del **73.8% en el *Backend***.
+
+### Cobertura de la Capa Frontend (React)
+
+La cobertura promedio de **Líneas** en el *Frontend* es del **89.18%**.
+
+* **Logro Principal:** La mayoría del código de la interfaz está cubierto. El componente **`MainPage.jsx`** (Subida de Audio) tiene la cobertura más alta, alcanzando el **97.36%** de líneas.
+* **Punto Crítico:** El componente **`Historial.jsx`** (Listar/Filtrar) tiene la cobertura de **Ramas** más baja (65.00%). Esto indica que existen **caminos condicionales** (como ciertos errores de API o validaciones complejas) que aún no están siendo probados por completo.
+
+### Cobertura de la Capa Backend (Node.js/Express)
+
+La cobertura de **Funciones** en el *Backend* es del **100%**, lo que garantiza que todos los *controllers* principales (CRUD) están siendo invocados por las pruebas.
+
+* **Promedio:** La cobertura general de líneas es del **74.19%**.
+* **Punto Crítico:** Al igual que en el *Frontend*, la cobertura de **Ramas** es la más baja (67.24%) en **`audiosController.js`**. Esto sugiere que las pruebas deben ser mejoradas para alcanzar los bloques de **manejo de errores críticos** y ciertas ramificaciones lógicas de consulta que actualmente no se ejecutan.
