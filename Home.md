@@ -41,6 +41,12 @@ Listado de las **condiciones asumidas** para simplificar el MVP y la identificac
 
 [Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Supuestos-y-dependencias)
 
+## ⚙️ Integración con Jenkins
+
+Detalle de la implementación de una pipeline de CI/CD para la automatización en tareas de pruebas, construcción y despliegue.
+
+[Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Integraci%C3%B3n-con-Jenkins)
+
 ## Evidencia del trabajo realizado
 Evidencia del trabajo realizado por el equipo durante el desarollo y testing
 [Ver más detalles](https://github.com/Equipo-4-INF331/Speech2Text-X/wiki/Evidencia-del-Trabajo-Realizado)
