@@ -11,3 +11,9 @@ Se creó una pipeline declarativa (Jenkinsfile) en la raíz del repositorio, la 
 5. **Build**: Se construye un ejecutable a partir del código fuente.
 6. **Deploy**: Se sube a producción si todo lo anterior se cumplió con éxito.
 
+## Detalles funcionales
+
+La pipeline está enlazada a través de una webhook con el repositorio, de manera que solo se ejecuta cada vez que detecta un cambio en la rama principal del proyecto. Además, también está enlazada a un canal de Slack, donde comunica si la ejecución de la pipeline para cierta instancia fue exitosa o no. Ambas integraciones se pueden realizar gracias a la interacción con la interfaz gráfica que ofrece Jenkins, disponible en el puerto 8080.
+
+También son muy importantes las configuraciones de otras tecnologías. Entre ellas está AWS EC2, que ofrece una máquina virtual, en la cual se despliega el proyecto, a la que se puede acceder a través de SSH. También,
+
