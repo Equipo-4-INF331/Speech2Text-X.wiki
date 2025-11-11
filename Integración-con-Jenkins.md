@@ -4,10 +4,10 @@ Se integró la herramienta Jenkins, la cual corresponde a una herramienta de int
 
 Se creó una pipeline declarativa (Jenkinsfile) en la raíz del repositorio, la cual especifica la estructura de la pipeline. En resumen, se incluyen etapas de:
 
-1. ### Variables de entorno: Se declaran todas las variables necesarias para el funcionamiento del sistema, que generalmente corresponden a datos sensibles.
-2. ### Checkout: Extrae y carga el código del repositorio remoto a la máquina en donde se ejecuta el sistema.
-3. ### Dependencias: Se instalan las dependencias esenciales para que el sistema funcione correctamente.
-4. ### Testing: La ejecución de pruebas es esencial para robustecer el funcionamiento de producción.
-5. ### Build: Se construye un ejecutable a partir del código fuente.
-6. ### Deploy: Se sube a producción si todo lo anterior se cumplió con éxito.
+1. **Variables de entorno**: Se declaran todas las variables necesarias para el funcionamiento del sistema, que generalmente corresponden a datos sensibles.
+2. **Checkout**: Extrae y carga el código del repositorio remoto a la máquina en donde se ejecuta el sistema.
+3. **Dependencias**: Se instalan las dependencias esenciales para que el sistema funcione correctamente.
+4. **Testing**: La ejecución de pruebas es esencial para robustecer el funcionamiento de producción.
+5. **Build**: Se construye un ejecutable a partir del código fuente.
+6. **Deploy**: Se sube a producción si todo lo anterior se cumplió con éxito.
 
