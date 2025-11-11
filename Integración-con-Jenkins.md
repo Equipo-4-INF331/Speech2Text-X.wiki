@@ -17,3 +17,8 @@ La pipeline está enlazada a través de una webhook con el repositorio, de maner
 
 También son muy importantes las configuraciones de otras tecnologías. Entre ellas está AWS EC2, que ofrece una máquina virtual, en la cual se despliega el proyecto, a la que se puede acceder a través de SSH. También, es muy importante la existencia de una archivo con las variables de entorno, pues como se mencionó en la misma estructura, requieren de estos valores secretos para que funcione el sistema. Luego, se debe considerar la configuración de Nginx, para habilitar así los puertos que requieren ser abiertos para que se pueda interactuar con todo lo relacionado al servidor; en particular, los puertos 22 (SSH, habilitado por defecto) y 80 (HTTP). Por último, PM2, que permite el funcionamiento continuo del sistema sin que se deba permanecer activo dentro de la máquina.
 
+## Próximos pasos
+* Migración de HTTP a HTTPS, para garantizar seguridad en la conexión.
+* Establecimiento de una dirección IP elástica, por si el servidor se apaga o sufre un problema, que se pueda acceder bajo una misma URL.
+* Solo versiones estables a desplegar.
+
